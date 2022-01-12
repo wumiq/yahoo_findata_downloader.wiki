@@ -1,0 +1,1 @@
+1. auto recover repo crash
